@@ -35,6 +35,7 @@ half the CPU of `sounddevice`.
 
 [**Repository**](https://github.com/Neksand/sound_rs) ·
 [**PyPI**](https://pypi.org/project/sound_rs) ·
+[**crates.io**](https://crates.io/crates/sound_rs) ·
 [**Docs**](https://neksand.github.io/sound_rs/)
 
 <img src="assets/rule.svg" width="100%" alt="">
