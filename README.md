@@ -30,7 +30,8 @@ already use.
 
 **sound_rs** — a Python audio library with a Rust core, published on PyPI. It plays files
 and raw NumPy arrays with low latency, using CPAL for audio I/O and PyO3 to keep the
-Python side thin. In its own benchmark it uses about half the CPU of `sounddevice`.
+Python side thin. In the reproducible benchmark in its `bench/` directory it uses about
+half the CPU of `sounddevice`.
 
 [**Repository**](https://github.com/Neksand/sound_rs) ·
 [**PyPI**](https://pypi.org/project/sound_rs) ·
@@ -65,5 +66,6 @@ Python side thin. In its own benchmark it uses about half the CPU of `sounddevic
 [GitHub](https://github.com/Neksand) ·
 [LinkedIn](https://www.linkedin.com/in/nur-mus-a06834345) ·
 [Website](https://neksand.github.io/) ·
+[Blog](https://neksand.github.io/blog/) ·
 [CV (PDF)](https://neksand.github.io/Nurassyl_Mussainov_CV.pdf) ·
 [+7 771 281 0710](tel:+77712810710)
